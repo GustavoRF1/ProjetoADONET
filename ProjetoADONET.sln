@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjetoADONET", "ProjetoADONET\ProjetoADONET.csproj", "{B6822E96-5E06-47D2-B451-8A2146858E78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6822E96-5E06-47D2-B451-8A2146858E78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6822E96-5E06-47D2-B451-8A2146858E78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6822E96-5E06-47D2-B451-8A2146858E78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6822E96-5E06-47D2-B451-8A2146858E78}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DE41050-C3DD-489F-AA74-3AD2CA025F8A}
+	EndGlobalSection
+EndGlobal
